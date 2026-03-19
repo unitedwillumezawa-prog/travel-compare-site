@@ -1,0 +1,68 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>ViralTrips | 絶景・人気旅行プラン比較</title>
+    <link href="https://fonts.googleapis.com/css2?family=Outfit:wght@300;400;600;800&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+    <!-- Navbar -->
+    <nav class="navbar">
+        <div class="logo">✨ ViralTrips</div>
+        <div class="nav-links">
+            <a href="#">ランキング</a>
+            <a href="#">格安プラン</a>
+            <a href="#">人気スポット</a>
+        </div>
+    </nav>
+
+    <!-- Hero Section -->
+    <header class="hero">
+        <div class="hero-content">
+            <h1>SNSで話題の絶景へ、<br><span class="gradient-text">賢くお得に旅しよう</span></h1>
+            <p>InstagramやTikTokでバズっている憧れの場所。航空券とホテル（Airbnb）の相場をチェックして、最高の卒業旅行・ご褒美旅行を計画しよう。</p>
+            <div class="filter-bar">
+                <button class="filter-btn active" data-filter="all">すべて</button>
+                <button class="filter-btn" data-filter="budget">学生・格安</button>
+                <button class="filter-btn" data-filter="insta">📸 インスタ映え</button>
+                <button class="filter-btn" data-filter="tiktok">🎵 TikTokで話題</button>
+                <button class="filter-btn" data-filter="europe">🌍 ヨーロッパ</button>
+                <button class="filter-btn" data-filter="asia">🌏 アジア</button>
+                <button class="filter-btn" data-filter="americas">🌎 アメリカ</button>
+            </div>
+        </div>
+    </header>
+
+    <!-- Grid Section -->
+    <main class="container">
+        <div class="grid" id="plan-grid">
+            <!-- Cards injected via JS -->
+        </div>
+    </main>
+
+    <!-- AI Chat Panel -->
+    <div class="ai-chat-overlay" id="aiChatOverlay"></div>
+    <div class="ai-chat-panel" id="aiChatPanel">
+        <div class="chat-header">
+            <div class="chat-title">
+                <span class="ai-icon">🤖</span> AIトラベルアシスタント
+            </div>
+            <button class="close-chat" id="closeChat">&times;</button>
+        </div>
+        <div class="chat-messages" id="chatMessages">
+            <div class="message ai">
+                <div class="avatar">AI</div>
+                <div class="text">こんにちは！旅行の行動プラン作成をお手伝いします。気になるプランの「AIでプラン作成」ボタンを押してください。</div>
+            </div>
+        </div>
+        <div class="chat-input-area">
+            <input type="text" id="chatInput" placeholder="AIに質問する (※AIアシスタント動作デモ)" disabled>
+            <button id="sendBtn" disabled>✈️</button>
+        </div>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
